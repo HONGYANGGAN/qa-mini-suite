@@ -1,0 +1,17 @@
+{
+  "name": "qa-mini-suite",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+  "test:a": "node src/projectA_test_runner.js",
+  "test:b": "node src/projectB_test_runner.js",
+  "test:c": "node src/projectC_test_runner.js",
+  "test:pw": "playwright test",
+  "test": "npm run test:pw"
+},
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
